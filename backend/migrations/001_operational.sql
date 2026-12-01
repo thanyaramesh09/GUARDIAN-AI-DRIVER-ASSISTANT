@@ -1,0 +1,12 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY,email TEXT NOT NULL UNIQUE,name TEXT NOT NULL,password_hash TEXT NOT NULL,created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS auth_sessions(token_hash TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,expires_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS vehicles(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),name TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS monitoring_sessions(id TEXT PRIMARY KEY,vehicle_id TEXT NOT NULL REFERENCES vehicles(id),kind TEXT NOT NULL,source TEXT NOT NULL,started_at TEXT NOT NULL,ended_at TEXT,config TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS events(seq INTEGER PRIMARY KEY AUTOINCREMENT,id TEXT NOT NULL UNIQUE,vehicle_id TEXT NOT NULL REFERENCES vehicles(id),session_id TEXT REFERENCES monitoring_sessions(id) ON DELETE CASCADE,source TEXT NOT NULL,type TEXT NOT NULL,severity TEXT NOT NULL,observed_at TEXT NOT NULL,created_at TEXT NOT NULL,status TEXT NOT NULL DEFAULT 'active',rule TEXT NOT NULL,model_version TEXT,confidence REAL,measurements TEXT NOT NULL,location TEXT,evidence TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS event_vehicle_seq ON events(vehicle_id,seq);
+CREATE INDEX IF NOT EXISTS event_dedupe ON events(session_id,type,created_at);
+CREATE TABLE IF NOT EXISTS readings(id INTEGER PRIMARY KEY AUTOINCREMENT,session_id TEXT NOT NULL REFERENCES monitoring_sessions(id) ON DELETE CASCADE,observed_at TEXT NOT NULL,result TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS locations(id INTEGER PRIMARY KEY AUTOINCREMENT,vehicle_id TEXT NOT NULL REFERENCES vehicles(id),observed_at TEXT NOT NULL,source TEXT NOT NULL,latitude REAL NOT NULL,longitude REAL NOT NULL,accuracy REAL NOT NULL,heading REAL,speed REAL);
+CREATE TABLE IF NOT EXISTS schema_migrations(version INTEGER PRIMARY KEY,applied_at TEXT NOT NULL);
+INSERT OR IGNORE INTO schema_migrations VALUES(1,datetime('now'));

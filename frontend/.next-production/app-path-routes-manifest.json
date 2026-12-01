@@ -1,0 +1,18 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/alerts/page": "/alerts",
+  "/analytics/page": "/analytics",
+  "/dashboard/page": "/dashboard",
+  "/driver-monitoring/page": "/driver-monitoring",
+  "/history/page": "/history",
+  "/emergency/page": "/emergency",
+  "/live-monitoring/page": "/live-monitoring",
+  "/login/page": "/login",
+  "/post-accident/page": "/post-accident",
+  "/page": "/",
+  "/register/page": "/register",
+  "/profile/page": "/profile",
+  "/medical-monitoring/page": "/medical-monitoring",
+  "/road-hazards/page": "/road-hazards",
+  "/settings/page": "/settings"
+}

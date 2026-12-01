@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/road-hazards/layout,_N_T_/road-hazards/page,_N_T_/road-hazards"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/94dab4d8b2e5b8a6d440d2ad08f1c4e168d9ed7ae01f336d14e3eca6c9c46475/$/road-hazards",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/road-hazards/page"
+    },
+    "isFallback": false
+  }
+}

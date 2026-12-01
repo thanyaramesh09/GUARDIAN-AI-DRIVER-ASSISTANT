@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/medical-monitoring/layout,_N_T_/medical-monitoring/page,_N_T_/medical-monitoring"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/b3fa40c380fb0aa3ec615bf0ad6ab65a4fbfcdcb8b42da7267c12fc6fd283976/$/medical-monitoring",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/medical-monitoring/page"
+    },
+    "isFallback": false
+  }
+}

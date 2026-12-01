@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/driver-monitoring/layout,_N_T_/driver-monitoring/page,_N_T_/driver-monitoring"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/a424ac79cf862f892ea1ffc3b2969e2540c6764cf348201e314bb236955f9b18/$/driver-monitoring",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/driver-monitoring/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "source": "Google public portrait test image repeated; calibration/performance smoke, not human-video accuracy",
+  "face": "loaded; guided 3-second calibration",
+  "hands": "loaded",
+  "capabilities": {
+    "phone": true,
+    "smoking": true,
+    "containers": true,
+    "sharp": true,
+    "drinking_action_model": false
+  },
+  "calibration": {
+    "state": "ready",
+    "message": "Calibrated; eye-closure and pose rules active",
+    "progress": 1,
+    "samples": 46,
+    "ear_threshold": 0.1432591755300811,
+    "neutral_pitch": 2.536366819643117,
+    "neutral_yaw": 1.70617655462031
+  },
+  "raw_ear": 0.19897107712511264,
+  "ear": 0.19897107712511264,
+  "actual_fps": 12.91,
+  "fast_path_ms_mean": 50.8,
+  "fast_path_ms_p95": 73.9,
+  "events": [],
+  "phone_smoke": [
+    {
+      "fixture": "000000000328",
+      "labelled_phone_count": 1,
+      "detected_phones": 1,
+      "confidence": [
+        0.285
+      ],
+      "hands": 0,
+      "processing_ms": 2405.4
+    },
+    {
+      "fixture": "000000000387",
+      "labelled_phone_count": 1,
+      "detected_phones": 0,
+      "confidence": [],
+      "hands": 0,
+      "processing_ms": 1341.6
+    },
+    {
+      "fixture": "000000000395",
+      "labelled_phone_count": 2,
+      "detected_phones": 3,
+      "confidence": [
+        0.465,
+        0.383,
+        0.435
+      ],
+      "hands": 1,
+      "processing_ms": 2746.3
+    },
+    {
+      "fixture": "000000000536",
+      "labelled_phone_count": 3,
+      "detected_phones": 0,
+      "confidence": [],
+      "hands": 0,
+      "processing_ms": 2770.6
+    },
+    {
+      "fixture": "000000000560",
+      "labelled_phone_count": 1,
+      "detected_phones": 0,
+      "confidence": [],
+      "hands": 0,
+      "processing_ms": 645.4
+    }
+  ]
+}

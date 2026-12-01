@@ -1,0 +1,20 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\Thanya\\OneDrive\\Documents\\ChatGPT\\7th sem major project\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "096180f579c7575261688e2dc54bd42987382deb5ae558f0e2818fb15c07b974",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": true,
+  "wandb": false,
+  "vscode_msg": true
+}

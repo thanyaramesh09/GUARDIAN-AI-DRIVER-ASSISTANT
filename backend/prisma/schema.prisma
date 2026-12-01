@@ -1,0 +1,157 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Severity {
+  INFO
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  role         String   @default("DRIVER")
+  driver       Driver?
+  createdAt    DateTime @default(now())
+}
+
+model Driver {
+  id                String             @id @default(cuid())
+  driverCode        String             @unique
+  userId            String?            @unique
+  user              User?              @relation(fields: [userId], references: [id])
+  name              String
+  phone             String?
+  vehicles          Vehicle[]
+  trips             Trip[]
+  healthLogs        HealthLog[]
+  drowsinessEvents  DrowsinessEvent[]
+  emergencyContacts EmergencyContact[]
+}
+
+model Vehicle {
+  id          String        @id @default(cuid())
+  driverId    String
+  driver      Driver        @relation(fields: [driverId], references: [id])
+  name        String
+  number      String
+  status      String
+  trips       Trip[]
+  accidents   Accident[]
+  locationLog LocationLog[]
+}
+
+model Trip {
+  id        String        @id @default(cuid())
+  driverId  String
+  vehicleId String
+  driver    Driver        @relation(fields: [driverId], references: [id])
+  vehicle   Vehicle       @relation(fields: [vehicleId], references: [id])
+  startedAt DateTime      @default(now())
+  endedAt   DateTime?
+  distanceKm Float        @default(0)
+  safetyScore Int         @default(88)
+  hazards   HazardEvent[]
+  alerts    Alert[]
+}
+
+model HealthLog {
+  id            String   @id @default(cuid())
+  driverId      String
+  driver        Driver   @relation(fields: [driverId], references: [id])
+  timestamp     DateTime @default(now())
+  heartRate     Int
+  spo2          Int
+  temperature   Float
+  breathingRate Int
+  estimated     Boolean  @default(true)
+  metadata      Json?
+}
+
+model DrowsinessEvent {
+  id           String   @id @default(cuid())
+  driverId     String
+  driver       Driver   @relation(fields: [driverId], references: [id])
+  timestamp    DateTime @default(now())
+  severity     Severity
+  ear          Float
+  blinkCount   Int
+  yawnCount    Int
+  fatigueScore Int
+  metadata     Json?
+}
+
+model HazardEvent {
+  id          String   @id @default(cuid())
+  tripId      String?
+  trip        Trip?    @relation(fields: [tripId], references: [id])
+  timestamp   DateTime @default(now())
+  objectType  String
+  confidence  Float
+  distanceM   Float
+  severity    Severity
+  location    String
+  metadata    Json?
+}
+
+model Accident {
+  id              String   @id @default(cuid())
+  vehicleId       String
+  vehicle         Vehicle  @relation(fields: [vehicleId], references: [id])
+  timestamp       DateTime @default(now())
+  location        String
+  severity        Severity
+  speedBeforeKmh  Int
+  occupantStatus  String
+  emergencyStatus String
+  metadata        Json?
+}
+
+model Alert {
+  id          String   @id @default(cuid())
+  tripId      String?
+  trip        Trip?    @relation(fields: [tripId], references: [id])
+  timestamp   DateTime @default(now())
+  type        String
+  severity    Severity
+  title       String
+  description String
+  location    String
+  read        Boolean  @default(false)
+  metadata    Json?
+}
+
+model EmergencyContact {
+  id       String @id @default(cuid())
+  driverId String
+  driver   Driver @relation(fields: [driverId], references: [id])
+  name     String
+  phone    String
+  relation String
+}
+
+model SystemStatus {
+  id        String   @id @default(cuid())
+  component String   @unique
+  status    String
+  updatedAt DateTime @updatedAt
+}
+
+model LocationLog {
+  id        String   @id @default(cuid())
+  vehicleId String
+  vehicle   Vehicle  @relation(fields: [vehicleId], references: [id])
+  timestamp DateTime @default(now())
+  latitude  Float
+  longitude Float
+  speedKmh  Int
+}

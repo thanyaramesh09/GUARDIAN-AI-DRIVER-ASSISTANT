@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/live-monitoring/layout,_N_T_/live-monitoring/page,_N_T_/live-monitoring"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/0833b25d1e7dd42de6034dbc5c7d09450453437023eab6281ebce50206e56541/$/live-monitoring",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/live-monitoring/page"
+    },
+    "isFallback": false
+  }
+}

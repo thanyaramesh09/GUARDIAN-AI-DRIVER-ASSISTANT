@@ -1,0 +1,166 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/chunks/app/_not-found/page-a1b5f41197a2fe7f.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/167fdbb967c00d5e.css",
+      "static/chunks/app/layout-17cea520084805a3.js"
+    ],
+    "/alerts/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/alerts/page-7a0ec2a568a0a972.js"
+    ],
+    "/analytics/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/analytics/page-7a0ec2a568a0a972.js"
+    ],
+    "/dashboard/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/dashboard/page-7a0ec2a568a0a972.js"
+    ],
+    "/driver-monitoring/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/driver-monitoring/page-7a0ec2a568a0a972.js"
+    ],
+    "/history/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/history/page-7a0ec2a568a0a972.js"
+    ],
+    "/emergency/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/emergency/page-7a0ec2a568a0a972.js"
+    ],
+    "/live-monitoring/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/live-monitoring/page-7a0ec2a568a0a972.js"
+    ],
+    "/login/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/login/page-850ae01d59c5ce75.js"
+    ],
+    "/post-accident/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/post-accident/page-7a0ec2a568a0a972.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/chunks/app/page-2856ef8e3a19b5b3.js"
+    ],
+    "/register/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/register/page-850ae01d59c5ce75.js"
+    ],
+    "/profile/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/profile/page-7a0ec2a568a0a972.js"
+    ],
+    "/medical-monitoring/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/medical-monitoring/page-7a0ec2a568a0a972.js"
+    ],
+    "/road-hazards/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/road-hazards/page-7a0ec2a568a0a972.js"
+    ],
+    "/settings/page": [
+      "static/chunks/webpack-6896b700978fe8f4.js",
+      "static/chunks/c7879cf7-b5ab1053c1d9a2e7.js",
+      "static/chunks/131-ed4ca8438184ba17.js",
+      "static/chunks/main-app-0e19db02b671cc5a.js",
+      "static/css/274af7b638ec18ea.css",
+      "static/chunks/225-a8167a62980299f1.js",
+      "static/chunks/461-221354acbf2d377a.js",
+      "static/chunks/app/settings/page-7a0ec2a568a0a972.js"
+    ]
+  }
+}
